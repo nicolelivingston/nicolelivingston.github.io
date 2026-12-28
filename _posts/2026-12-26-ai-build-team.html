@@ -1,0 +1,133 @@
+---
+layout: default
+title: "How I run an AI build team"
+description: "I build my own apps without a dev team. A team of AI agents writes and checks the code. I decide what gets built, what the rules are, and what goes live."
+---
+<header class="in mono top"><a href="/">nicolelivingston.com</a><a href="https://www.linkedin.com/in/nicolelivingston/">linkedin <span aria-hidden="true" style="color:#7A2E3A">→</span></a></header>
+<main>
+<div class="in uc-hero">
+<div class="mono uc-eyebrow"><span></span>use case</div>
+<h1 class="serif uc-title">How I run an <i>AI build team</i></h1>
+<p class="serif uc-dek">I build my own apps without a dev team. A team of AI agents writes and checks the code. I decide what gets built, what the rules are, and what goes live.</p>
+<p class="mono uc-meta">december 2026 · tools: claude, linear, and github</p>
+</div>
+<div class="band">
+<div class="ticket">
+<div class="tmain">
+<h2 class="serif uc-h2">How far should my <i>yes</i> carry?</h2>
+<p class="uc-body">An AI agent can do a lot with one yes. Tell it "you can change this" and that can turn into a chain of actions I never meant to OK. So before any code got written, I had to decide what the agents can do on their own, when they have to check back with me, and how I'd know what happened well enough to trust it next time.</p>
+</div>
+<div class="perf"></div>
+<div class="stub">
+<h3 class="lbl mono" style="margin:0 0 12px;font-weight:400">my scorecard</h3>
+<p class="serif uc-quote">Quality, accuracy, and speed should be increasing; costs and my time in the loop should be decreasing.</p>
+</div>
+</div>
+</div>
+<div class="in uc-two">
+<figure class="uc-fig">
+<h2 class="serif uc-h2">How a change <i>moves</i></h2>
+<div class="uc-grid">
+<svg viewBox="0 0 300 728" role="img" aria-label="Diagram of how a change moves in seven steps. One: I decide what gets built. I OK the story and the design. Two: AI agents build it and test it. Three: a fresh AI agent that didn't write it reviews it, specialists join by risk, and blockers go back to step two. Four: the agents put it on a test copy. Steps two to four run inside rules the agents can't change. Five: I read the daily demo, with one decision list and defaults. Six: I say yes and put it live. The agents can't reach the live keys. Seven: the system measures it. Every run logs cost and quality, a retro proposes changes, and I approve them. Then it goes back to step one with what I learned.">
+<defs><marker id="uc-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9.5,5 L0,9.2 z" fill="#1E1B18"/></marker></defs>
+<g font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#1E1B18">
+<rect x="28" y="1" width="244" height="20" fill="#FBF8F1"/>
+<rect x="32" y="6" width="10" height="10" fill="#7A2E3A" stroke="#1E1B18" stroke-width="1"/><text x="47" y="15">me</text>
+<rect x="84" y="6" width="10" height="10" fill="#5E6326" stroke="#1E1B18" stroke-width="1"/><text x="99" y="15">ai agents</text>
+<rect x="180" y="6" width="10" height="10" fill="#A9B8A0" stroke="#1E1B18" stroke-width="1"/><text x="195" y="15">the system</text>
+</g>
+<g fill="none" stroke="#1E1B18" stroke-width="1.4">
+<path d="M60,102 V136" marker-end="url(#uc-arrow)"/>
+<path d="M60,190 V214" marker-end="url(#uc-arrow)"/>
+<path d="M262,216 V192" marker-end="url(#uc-arrow)"/>
+<path d="M60,304 V326" marker-end="url(#uc-arrow)"/>
+<path d="M60,380 V414" marker-end="url(#uc-arrow)"/>
+<path d="M60,488 V510" marker-end="url(#uc-arrow)"/>
+<path d="M60,584 V606" marker-end="url(#uc-arrow)"/>
+<path d="M60,696 V714 H10 V66 H30" marker-end="url(#uc-arrow)"/>
+</g>
+<rect x="22" y="116" width="276" height="278" fill="none" stroke="#1E1B18" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="76" y="108" width="194" height="16" fill="#FBF8F1"/>
+<text x="173" y="120" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#1E1B18">rules the agents can't change</text>
+<rect x="148" y="196" width="104" height="16" fill="#FBF8F1"/>
+<text x="250" y="208" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#1E1B18">blockers go back</text>
+<rect x="68" y="706" width="204" height="16" fill="#FBF8F1"/>
+<text x="72" y="718" font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#1E1B18">back to 01, with what I learned</text>
+<g stroke="#1E1B18" stroke-width="1">
+<rect x="32" y="30" width="256" height="72" fill="#7A2E3A"/>
+<rect x="32" y="138" width="256" height="52" fill="#5E6326"/>
+<rect x="32" y="216" width="256" height="88" fill="#5E6326"/>
+<rect x="32" y="328" width="256" height="52" fill="#5E6326"/>
+<rect x="32" y="416" width="256" height="72" fill="#7A2E3A"/>
+<rect x="32" y="512" width="256" height="72" fill="#7A2E3A"/>
+<rect x="32" y="608" width="256" height="88" fill="#A9B8A0"/>
+</g>
+<g font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#F4EFE3">
+<text x="46" y="48">01</text><text x="274" y="48" text-anchor="end">me</text>
+<text x="46" y="156">02</text><text x="274" y="156" text-anchor="end">ai agents</text>
+<text x="46" y="234">03</text><text x="274" y="234" text-anchor="end">ai agents</text>
+<text x="46" y="346">04</text><text x="274" y="346" text-anchor="end">ai agents</text>
+<text x="46" y="434">05</text><text x="274" y="434" text-anchor="end">me</text>
+<text x="46" y="530">06</text><text x="274" y="530" text-anchor="end">me</text>
+<text x="46" y="626" fill="#1E1B18">07</text><text x="274" y="626" text-anchor="end" fill="#1E1B18">the system</text>
+</g>
+<g font-family="'DM Serif Display',serif" font-size="17" fill="#F4EFE3">
+<text x="46" y="71">Decide what gets built.</text>
+<text x="46" y="178">Build it and test it.</text>
+<text x="46" y="257">Review it.</text>
+<text x="46" y="368">Put it on a test copy.</text>
+<text x="46" y="457">Read the daily demo.</text>
+<text x="46" y="553">Say yes, and put it live.</text>
+<text x="46" y="649" fill="#1E1B18">Measure it.</text>
+</g>
+<g font-family="Inter,sans-serif" font-size="12.5" fill="#F4EFE3">
+<text x="46" y="90">I OK the story and the design.</text>
+<text x="46" y="276">A fresh agent that didn't write it.</text>
+<text x="46" y="292">Specialists join by risk.</text>
+<text x="46" y="476">One decision list, with defaults.</text>
+<text x="46" y="572">Agents can't reach the live keys.</text>
+<text x="46" y="668" fill="#1E1B18">Every run logs cost and quality.</text>
+<text x="46" y="684" fill="#1E1B18">A retro proposes. I approve.</text>
+</g>
+</svg>
+</div>
+<figcaption>A change starts and ends with me. The agents do everything in between, inside rules they can't change.</figcaption>
+</figure>
+<div>
+<div class="torn mono">field notes</div>
+<h2 class="serif uc-h2" style="margin-bottom:18px">What I <i>decided</i></h2>
+<div class="pr uc-pr"><span class="mono">01</span><div><span class="serif">I keep <i>three decisions.</i></span><p>What gets built, what the rules are, and what goes live. The rest is the agents' job.</p></div></div>
+<div class="pr uc-pr"><span class="mono">02</span><div><span class="serif">Four hard lines <i>no agent can change.</i></span><p>Safe changes only. No spending money. Nothing goes live until it has run on a test copy and I've said yes. The rules themselves change only with my yes. To back that up, the keys to the live app stay out of the agents' reach.</p></div></div>
+<div class="pr uc-pr"><span class="mono">03</span><div><span class="serif">The agent that writes a change <i>never reviews it.</i></span><p>A fresh agent does. Thirteen specialist roles (security, data, accessibility, and more) join only when a change touches their area, so a small fix gets a small review. A blocker gets fixed before anything merges, and no agent can waive one.</p></div></div>
+<div class="pr uc-pr"><span class="mono">04</span><div><span class="serif">Questions come in <i>one daily list,</i> with defaults.</span><p>I get one demo and one numbered list a day. Most decisions have a default that applies unless I veto it, so the work doesn't wait on me. Anything that touches a hard line waits for my yes.</p></div></div>
+<div class="pr uc-pr"><span class="mono">05</span><div><span class="serif">It <i>measures itself.</i></span><p>Every run logs what it built, what the reviews caught, and what it cost. A scheduled retro proposes changes to the system, and nothing changes without my yes.</p></div></div>
+</div>
+</div>
+<div class="in uc-two uc-rec">
+<div class="libcard uc-card">
+<svg class="clip" width="26" height="64" viewBox="0 0 26 64" aria-hidden="true"><path d="M8 44 V12 a5 5 0 0 1 10 0 V50 a8 8 0 0 1 -16 0 V18" fill="none" stroke="#6b6458" stroke-width="2.2" stroke-linecap="round"/></svg>
+<h2 class="ctitle" style="margin:0 0 4px;font-weight:400">SO FAR</h2>
+<p class="uc-asof">three weeks in · december 2026</p>
+<dl class="uc-stats">
+<div><dt>1 month</dt><dd>from idea to a live app. It's private for now.</dd></div>
+<div><dt>390+ changes</dt><dd>built by the agents and merged.</dd></div>
+<div><dt>130+ caught</dt><dd>problems the review step stopped before they could go in. One night, with no input from me, it flagged 9. The agents fixed 8 by morning, and 1 waited for my decision.</dd></div>
+<div><dt>9 releases</dt><dd>each one with my yes.</dd></div>
+</dl>
+</div>
+<div>
+<h2 class="serif uc-h2">What the data <i>changed</i></h2>
+<p class="uc-body">For a few days I ran the agents day and night. Then each change started costing about twice as much. The log showed the agents had run out of useful work and were waiting on my decisions, so I went back to one run a day.</p>
+<h2 class="serif uc-h2 uc-gap">Where it <i>stands</i></h2>
+<p class="uc-body">It's early. The system is about three weeks old, and I change it every week. It builds one of my apps today, and two more are in line. I'm the only user so far.</p>
+<p class="uc-body">One idea carries into the apps too. Each one treats a person's own AI agent as a user, with clear limits on what it can change without a yes.</p>
+</div>
+</div>
+</main>
+<footer>
+<div class="foot">
+<h2 class="serif" style="font-size:25px;flex:1;margin:0;font-weight:400">Want to <i>connect?</i></h2>
+<a class="pill mono" href="https://www.linkedin.com/in/nicolelivingston/" style="background:#F4EFE3;color:#1E1B18">find me on linkedin <span aria-hidden="true">→</span></a>
+</div>
+<div class="fine mono">Views are my own.</div>
+</footer>

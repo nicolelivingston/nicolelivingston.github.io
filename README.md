@@ -8,7 +8,7 @@ Nicole Livingston's personal site. Jekyll on GitHub Pages, served at https://nic
 - `_layouts/default.html`: the page shell (fonts, link preview tags, favicon, tile background).
 - `assets/css/site.css`: all styles.
 - `assets/img/`: photos (location data stripped), the favicon set, and `og-image.png`, the link preview picture.
-- `_posts/`: notes go here later as `YYYY-MM-DD-title.md`. The RSS feed (`/feed.xml`) builds itself.
+- `_posts/`: notes, as `YYYY-MM-DD-title.md` or `.html`. The RSS feed (`/feed.xml`) builds itself.
 
 ## Updating What I'm up to
 
