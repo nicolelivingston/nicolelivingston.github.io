@@ -40,6 +40,10 @@ document.querySelectorAll('a[href^="http"]').forEach(function (a) {
   a.dataset.goatcounterReferrer = location.pathname;
 });
 </script>
+{% if page.url == "/404.html" %}<script>
+/* Visitor stats: on the 404 page, log which URL was asked for. Path only, no query string. */
+window.goatcounter = {path: function () { return '/404' + location.pathname.slice(0, 200); }};
+</script>{% endif %}
 <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>
